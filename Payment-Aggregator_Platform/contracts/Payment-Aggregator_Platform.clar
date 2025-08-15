@@ -43,7 +43,6 @@
     preferred-provider: (optional uint)
   }
 )
-
 ;; Payment Records
 (define-map payments
   { payment-id: uint }
