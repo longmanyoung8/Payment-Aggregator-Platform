@@ -331,7 +331,6 @@
     (ok payment-id)
   )
 )
-
 ;; Refund a payment
 (define-public (refund-payment (payment-id uint))
   (let (
