@@ -69,7 +69,6 @@
   { customer: principal, payment-id: uint }
   { exists: bool }
 )
-
 ;; Provider Statistics
 (define-map provider-stats
   { provider-id: uint }
