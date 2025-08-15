@@ -234,7 +234,6 @@
     (ok true)
   )
 )
-
 ;; Process payment with automatic provider selection
 (define-public (process-payment 
   (customer principal)
