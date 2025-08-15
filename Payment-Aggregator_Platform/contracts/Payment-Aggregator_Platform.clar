@@ -87,7 +87,6 @@
 )
 
 ;; Read-only functions
-
 ;; Get payment provider details
 (define-read-only (get-payment-provider (provider-id uint))
   (map-get? payment-providers { provider-id: provider-id })
