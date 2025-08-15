@@ -209,7 +209,6 @@
     (ok true)
   )
 )
-
 ;; Register a new merchant
 (define-public (register-merchant (merchant-name (string-ascii 100)))
   (begin
