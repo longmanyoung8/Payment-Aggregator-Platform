@@ -156,7 +156,6 @@
 )
 
 ;; Public functions
-
 ;; Initialize contract with default providers
 (define-public (initialize-contract)
   (begin
