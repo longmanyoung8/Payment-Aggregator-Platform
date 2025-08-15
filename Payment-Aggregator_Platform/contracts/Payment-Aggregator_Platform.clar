@@ -64,7 +64,6 @@
   { merchant: principal, payment-id: uint }
   { exists: bool }
 )
-
 ;; Customer Payment History
 (define-map customer-payments
   { customer: principal, payment-id: uint }
