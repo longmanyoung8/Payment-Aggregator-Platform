@@ -32,7 +32,6 @@
     min-amount: uint
   }
 )
-
 ;; Merchant Configuration
 (define-map merchants
   { merchant-address: principal }
