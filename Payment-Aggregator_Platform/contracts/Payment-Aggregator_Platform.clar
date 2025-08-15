@@ -91,7 +91,6 @@
 (define-read-only (get-payment-provider (provider-id uint))
   (map-get? payment-providers { provider-id: provider-id })
 )
-
 ;; Get merchant information
 (define-read-only (get-merchant-info (merchant-address principal))
   (map-get? merchants { merchant-address: merchant-address })
